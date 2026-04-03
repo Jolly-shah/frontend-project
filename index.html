@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campaign Dashboard</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+    <aside class="sidebar" id="sidebar">
+
+            <div class="sidebar-top">
+
+                <div class="logo-header">
+
+                    <div class="logo" onclick="window.location.href='index.html'">
+                        <img src="Isolation_Mode.png" alt="logo">
+                        <span>Frontend Task</span>
+                    </div>
+
+                    <!-- Right side icon -->
+                   <div class="sidebar-toggle" id="sidebarToggle">
+                        <img src="panel-right-close(1).svg" alt="toggle">
+                    </div>
+
+                </div>
+
+               <button class="menu-btn active" >
+    <img src="marketing.png" alt="logo">
+    <span>Campaign</span>
+</button>
+
+            </div>
+            <div>
+                <div class="user-card">
+
+                    <div class="user-header">
+
+                        <div class="user-info">
+                            <img src="Active.png" alt="profile">
+
+                            <div>
+                                <div class="john-doe-text">John Doe</div>
+                                <p class="admin-text">Admin</p>
+                            </div>
+                        </div>
+
+                        <!-- Right side icon -->
+                        <div class="logout-icon">
+                            <img src="Frame21.svg" alt="logout">
+                        </div>
+
+                    </div>
+                    <p class="email-text">Email </p>
+                    <p class="email">johndoe@gmail.com</p>
+                </div>
+
+                <div class="theme" aria-label="theme toggle">
+
+                    <button id="lightBtn" class="theme-btn active">
+                        <img src="sun-03.png" alt="Light">
+                        Light
+                    </button>
+
+                    <button id="darkBtn" class="theme-btn">
+                        <img src="moon-02.png" alt="Dark">
+                        Dark
+                    </button>
+
+                </div>
+            </div>
+
+
+
+        </aside>
+
+
+        <!-- MAIN -->
+
+        <div class="main">
+
+            <!-- HEADER -->
+
+            <header class="header">
+
+                <div class="breadcrumb">
+                    <img src="Icon.png" alt="home">
+                    <img src="Icon.svg" alt="arrow">
+                    <span>Campaign</span>
+                </div>
+
+                <div class="profile">
+
+                    <div>
+                        <p class="john-header">John Doe</p>
+                        <span class="admin-header">Admin</span>
+                    </div>
+                    <img src="Active.png">
+                </div>
+
+            </header>
+
+
+            <!-- CONTENT -->
+
+            <div class="content">
+
+                <div class="filters">
+
+                    <select class="filter-select">
+                        <option>All</option>
+                        <option>Active</option>
+                        <option>Paused</option>
+                    </select>
+
+                    <div class="search-box">
+                        <img src="search-01.svg" class="search-icon" alt="search">
+                        <input type="text" placeholder="Search">
+                    </div>
+
+                </div>
+
+
+                <div class="empty-state">
+
+                    <img src="OBJECT.png" alt="empty state">
+
+                    <button class="campaign-btn" id="openModal">New Campaign</button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    <div class="modal-overlay" id="campaignModal">
+
+        <div class="modal-box">
+
+            <div class="modal-header">
+                <div>
+                    <span>Select Workflow Mode</span>
+                    <p>Choose how you want your campaign to behave</p>
+                </div>
+
+                <span class="close-modal" id="closeModal">
+                    <img src="cancel-circle.svg">
+                </span>
+            </div>
+          <div class="workflow-card active" id="advancedWorkflow">
+
+                <img src="checked.svg" class="radio-icon">
+
+                <div class="workflow-text">
+                    <h4>Advanced Workflow <span class="tag">Recommended</span></h4>
+                    <p>Best for high-volume outreach</p>
+                    <ul class="feature-list">
+                        <li>Conditional logic</li>
+                        <li>Multiple paths</li>
+                        <li>More control</li>
+                    </ul>
+                </div>
+
+                <img src="modal1.svg" class="workflow-img">
+
+            </div>
+
+
+           <div class="workflow-card" id="standardWorkflow">
+
+                <img src="Unchecked.svg" class="radio-icon">
+
+                <div class="workflow-text">
+                    <h4>Standard Workflow</h4>
+                    <p>Best for beginners</p>
+                       <ul class="feature-list">
+                        <li> Linear steps</li>
+                        <li> No conditions </li>
+                        <li>Easy Setup</li>
+                    </ul>
+                </div>
+
+                <img src="modal2.svg" class="workflow-img">
+
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn-secondary" id="closeModalBtn">Close</button>
+               <button class="btn-primary" id="nextBtn">Next</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

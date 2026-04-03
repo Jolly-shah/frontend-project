@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Advance Campaign Dashboard</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+      <aside class="sidebar" id="sidebar">
+
+            <div class="sidebar-top">
+
+                <div class="logo-header">
+
+                    <div class="logo" onclick="window.location.href='index.html'">
+                        <img src="Isolation_Mode.png" alt="logo">
+                        <span>Frontend Task</span>
+                    </div>
+
+                    <!-- Right side icon -->
+                   <div class="sidebar-toggle" id="sidebarToggle">
+                        <img src="panel-right-close(1).svg" alt="toggle">
+                    </div>
+
+                </div>
+
+               <button class="menu-btn active">
+    <img src="marketing.png" alt="logo">
+    <span>Campaign</span>
+</button>
+
+            </div>
+            <div>
+                <div class="user-card">
+
+                    <div class="user-header">
+
+                        <div class="user-info">
+                            <img src="Active.png" alt="profile">
+
+                            <div>
+                                <div class="john-doe-text">John Doe</div>
+                                <p class="admin-text">Admin</p>
+                            </div>
+                        </div>
+
+                        <!-- Right side icon -->
+                        <div class="logout-icon">
+                            <img src="Frame21.svg" alt="logout">
+                        </div>
+
+                    </div>
+                    <p class="email-text">Email </p>
+                    <p class="email">johndoe@gmail.com</p>
+                </div>
+
+                <div class="theme" aria-label="theme toggle">
+
+                    <button id="lightBtn" class="theme-btn active">
+                        <img src="sun-03.png" alt="Light">
+                        Light
+                    </button>
+
+                    <button id="darkBtn" class="theme-btn">
+                        <img src="moon-02.png" alt="Dark">
+                        Dark
+                    </button>
+
+                </div>
+            </div>
+
+
+
+        </aside>
+
+
+        <!-- MAIN -->
+
+        <div class="main">
+
+            <!-- HEADER -->
+
+            <header class="header">
+
+                <div class="breadcrumb">
+                    <span class="path-active">Campaign</span>
+                    <img src="Icon.svg" alt="arrow">
+                    <span>Advance Campaign</span>
+                </div>
+
+                <div class="profile">
+
+                    <div>
+                        <p class="john-header">John Doe</p>
+                        <span class="admin-header">Admin</span>
+                    </div>
+                    <img src="Active.png">
+                </div>
+
+            </header>
+
+
+            <!-- CONTENT -->
+
+            <div class="content-campaign">
+
+                <!-- STEPS -->
+                <div class="steps">
+
+                    <div class="step active">
+                        <img src="Button.svg">
+                        Define Target Audience
+                    </div>
+
+                    <img src="Icon-arrow.svg" class="step-arrow">
+
+                    <div class="step">
+                        <img src="Button-1.svg">
+                        Sender Profiles
+                    </div>
+
+                    <img src="Icon-arrow.svg" class="step-arrow">
+
+                    <div class="step">
+                        <img src="Button-2.svg">
+                        Settings
+                    </div>
+
+                    <img src="Icon-arrow.svg" class="step-arrow">
+
+                    <div class="step">
+                        <img src="Button-3.svg">
+                        Stats
+                    </div>
+
+                </div>
+
+
+                <!-- IMPORT METHOD -->
+                <div class="import-section">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="import-box">
+
+                        <div class="import-header">
+                            <span>Choose Import Method</span>
+                            <img src="upward.svg" alt="upward arrow">
+                        </div>
+
+                        <div class="import-grid">
+
+                            <div class="import-card">
+                                <img src="linkedin-01.svg">
+                                <h4>LinkedIn <br /> Search</h4>
+                                <p>(Basic, Sales Nav, Post,<br>Group or Event URL)</p>
+                            </div>
+
+                            <div class="import-card">
+                                <img src="calendar-04.svg">
+                                <h4>Upload <br />CSV File</h4>
+                                <p>
+                                    Upload LinkedIn profiles<br>
+                                    via CSV.
+                                    <span class="download">Download Sample</span>
+                                </p>
+                            </div>
+
+                            <div class="import-card">
+                                <img src="user-list.png">
+                                <h4>Lead <br /> Lists</h4>
+                                <p>Use Lead Finder to find<br>audience.</p>
+                            </div>
+
+                            <div class="import-card">
+                                <img src="linkedin-01.svg">
+                                <h4>Inbound <br />Webhook</h4>
+                                <p>Sync leads from zapier,<br>n8n make in real time</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="next-btn-wrapper">
+                    <button class="next-btn">Next</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
